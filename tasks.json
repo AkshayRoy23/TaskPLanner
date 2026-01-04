@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Review core Python concepts (data types, control flow, functions, OOP)",
+    "due": null,
+    "created": "2025-12-30T21:26:34.900060"
+  },
+  {
+    "id": 2,
+    "title": "Practice coding problems (e.g., LeetCode, HackerRank)",
+    "due": null,
+    "created": "2025-12-30T21:26:34.913268"
+  },
+  {
+    "id": 3,
+    "title": "Create a cheat sheet or summary of key syntax and concepts",
+    "due": null,
+    "created": "2025-12-30T21:26:34.935669"
+  },
+  {
+    "id": 4,
+    "title": "reminder for 11 AM today",
+    "due": null,
+    "created": "2025-12-31T09:46:10.926959"
+  }
+]
